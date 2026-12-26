@@ -11,6 +11,7 @@ I like software that works for real people in real conditions — low connectivi
 | [Presy — Offline Studio](https://github.com/Dev-belani15/presy-offline-studio) | Offline-first Android music, audiobook & eBook player with resume, bookmarks and widgets | Kotlin, Jetpack Compose, Media3, Room |
 | [Presy AI](https://github.com/Dev-belani15/presy-ai) | 100% offline multimodal AI assistant — chat, PDF RAG and image vision, no cloud | Python, FastAPI, Ollama, React, ChromaDB |
 | [Resume Builder](https://github.com/Dev-belani15/resume-builder) | Free, privacy-first AI resume builder & ATS reviewer with identity masking and watermark-free PDF/DOCX export | Next.js, TypeScript, Groq, Gemini |
+| [BunBudget](https://github.com/Dev-belani15/BunBudget) | Simple personal budget & expense tracker for Android and iOS — local-first, no account, no cloud, downloadable APK | Capacitor, JavaScript, Android, iOS |
 | [ADG Billing App](https://github.com/Dev-belani15/adg-billing-app) | Indian retail POS & ERP — multi-counter checkout, barcode scanning, GST billing | Next.js, TypeScript, Prisma |
 | [Domain Manager App](https://github.com/Dev-belani15/domain-manager-app) | Multi-tenant domain portal with strict client data isolation and admin dashboard | Express, Supabase, Firebase Auth |
 | [Blog Password Manager](https://github.com/Dev-belani15/blog-password-manager) | Internal WordPress credential vault with two-key envelope encryption and audit logging | TypeScript, React, Express, Supabase |
