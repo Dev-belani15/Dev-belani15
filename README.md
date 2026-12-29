@@ -13,7 +13,7 @@ I build practical software that respects privacy, works with limited connectivit
 | [PRESY AI](https://github.com/Dev-belani15/presy-ai) | Local multimodal AI assistant with document retrieval and image analysis | Python · FastAPI · Ollama · React |
 | [PRESY Offline Studio](https://github.com/Dev-belani15/presy-offline-studio) | Offline music, audiobooks and eBooks on Android | Kotlin · Compose · Media3 · Room |
 | [TalentForge](https://github.com/Dev-belani15/resume-builder) · [Live app](https://talentforge.embarko.app/) | AI-assisted resume building and ATS feedback | Next.js · TypeScript · Groq · Gemini |
-| [ROSSO — The Art of Speed](https://github.com/Dev-belani15/rosso-art-of-speed) | Cinematic automotive storytelling and scroll-controlled motion | JavaScript · CSS · Web animation |
+| [ROSSO — The Art of Speed](https://github.com/Dev-belani15/rosso-art-of-speed) · [Live experience](https://rosso-art-of-speed-nine.vercel.app/) | Cinematic automotive storytelling and scroll-controlled motion | JavaScript · CSS · Web animation |
 | [BunBudget](https://github.com/Dev-belani15/BunBudget) | Local-first budgeting and expense tracking on mobile | Capacitor · JavaScript |
 | [DreamRoom Designer](https://github.com/Dev-belani15/dreamroom-designer) · [Live app](https://dreamroom-designer.embarko.app/) | Interactive room design experience | Next.js · TypeScript |
 
