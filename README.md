@@ -59,3 +59,5 @@ A cinematic automotive experience that explores design, craftsmanship and motion
 ---
 
 [GitHub repositories](https://github.com/Dev-belani15?tab=repositories) · [Selected project portfolio](ENGINEERING.md)
+
+**Connect:** [Instagram @devbelani.builds](https://www.instagram.com/devbelani.builds/) · [devbelani15@gmail.com](mailto:devbelani15@gmail.com)
