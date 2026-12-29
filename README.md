@@ -1,40 +1,49 @@
-# Hi, I'm Dev Belani 👋
+![Dev Belani — Android, full-stack, local AI and interactive web](assets/profile-banner.svg)
 
-**Android & full-stack developer** building offline-first apps like PRESY. B.Tech AI student.
+# Hi, I'm Dev Belani
 
-I like software that works for real people in real conditions — low connectivity, small businesses, and teams that need security without complexity.
+**Android & Full-Stack Developer · B.Tech AI Student**
 
-## 🚀 Featured projects
+I build practical software that respects privacy, works with limited connectivity, and makes complex technology feel approachable. My work spans offline Android applications, local AI, full-stack products, and immersive web experiences.
 
-| Project | What it does | Stack |
+## Featured work
+
+| Project | Experience | Core technology |
 |---|---|---|
-| [Presy — Offline Studio](https://github.com/Dev-belani15/presy-offline-studio) | Offline-first Android music, audiobook & eBook player with resume, bookmarks and widgets | Kotlin, Jetpack Compose, Media3, Room |
-| [Presy AI](https://github.com/Dev-belani15/presy-ai) | 100% offline multimodal AI assistant — chat, PDF RAG and image vision, no cloud | Python, FastAPI, Ollama, React, ChromaDB |
-| [Resume Builder](https://github.com/Dev-belani15/resume-builder) | Free, privacy-first AI resume builder & ATS reviewer with identity masking and watermark-free PDF/DOCX export | Next.js, TypeScript, Groq, Gemini |
-| [BunBudget](https://github.com/Dev-belani15/BunBudget) | Simple personal budget & expense tracker for Android and iOS — local-first, no account, no cloud, downloadable APK | Capacitor, JavaScript, Android, iOS |
-| [ADG Billing App](https://github.com/Dev-belani15/adg-billing-app) | Indian retail POS & ERP — multi-counter checkout, barcode scanning, GST billing | Next.js, TypeScript, Prisma |
-| [Domain Manager App](https://github.com/Dev-belani15/domain-manager-app) | Multi-tenant domain portal with strict client data isolation and admin dashboard | Express, Supabase, Firebase Auth |
-| [Blog Password Manager](https://github.com/Dev-belani15/blog-password-manager) | Internal WordPress credential vault with two-key envelope encryption and audit logging | TypeScript, React, Express, Supabase |
+| [PRESY AI](https://github.com/Dev-belani15/presy-ai) | Local multimodal AI assistant with document retrieval and image analysis | Python · FastAPI · Ollama · React |
+| [PRESY Offline Studio](https://github.com/Dev-belani15/presy-offline-studio) | Offline music, audiobooks and eBooks on Android | Kotlin · Compose · Media3 · Room |
+| [TalentForge](https://github.com/Dev-belani15/resume-builder) · [Live app](https://talentforge.embarko.app/) | AI-assisted resume building and ATS feedback | Next.js · TypeScript · Groq · Gemini |
+| [ROSSO — The Art of Speed](https://github.com/Dev-belani15/rosso-art-of-speed) | Cinematic automotive storytelling and scroll-controlled motion | JavaScript · CSS · Web animation |
+| [BunBudget](https://github.com/Dev-belani15/BunBudget) | Local-first budgeting and expense tracking on mobile | Capacitor · JavaScript |
+| [DreamRoom Designer](https://github.com/Dev-belani15/dreamroom-designer) · [Live app](https://dreamroom-designer.embarko.app/) | Interactive room design experience | Next.js · TypeScript |
 
-## 🛠️ Tech I work with
+## Engineering projects
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+- [ADG Billing](https://github.com/Dev-belani15/adg-billing-app) — retail POS, inventory workflows, barcode checkout and GST invoicing.
+- [Domain Manager](https://github.com/Dev-belani15/domain-manager-app) — multi-tenant domain management and administrative workflows.
+- [Blog Password Manager](https://github.com/Dev-belani15/blog-password-manager) — credential management with envelope encryption, role-based access and audit logging.
+- **ORBIT** — immersive space exploration and educational visualization, currently in development.
 
-## 🌱 Currently
+## Technical toolkit
 
-- Building **Presy** (offline-first music, eBook and audiobook app)
-- Building **Resume Builder** (privacy-first AI resume builder)
-- Learning **Python** and exploring AI products
+**Mobile & local-first**
 
-## 📫 Reach me
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=black) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?logo=capacitor&logoColor=white)
 
-- GitHub: [@Dev-belani15](https://github.com/Dev-belani15)
-- Email: devbelani15@gmail.com
+**Frontend & interactive experiences**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css&logoColor=white)
+
+**Backend & data**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=black)
+
+**Artificial intelligence**
+
+![Ollama](https://img.shields.io/badge/Ollama-0B1220?logo=ollama&logoColor=white) ![Local AI](https://img.shields.io/badge/Local_AI-2563EB) ![RAG](https://img.shields.io/badge/RAG-0F766E) ![Multimodal](https://img.shields.io/badge/Multimodal_AI-6366F1) ![Groq](https://img.shields.io/badge/Groq-F55036) ![Gemini](https://img.shields.io/badge/Gemini-4285F4)
+
+## What I'm building toward
+
+Useful real-world software, elegant interfaces and AI tools that make sense for everyday users. I'm continuing to learn and deepen my engineering skills through hands-on projects.
+
+Connect through [GitHub](https://github.com/Dev-belani15).
