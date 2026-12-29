@@ -6,6 +6,8 @@
 
 I build practical software that respects privacy, works with limited connectivity, and makes complex technology feel approachable. My work spans offline Android applications, local AI, full-stack products, and immersive web experiences.
 
+[**Engineering portfolio and verified build/test evidence**](ENGINEERING.md)
+
 ## Featured work
 
 | Project | Experience | Core technology |
