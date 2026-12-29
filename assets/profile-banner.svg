@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Dev Belani — Developer Portfolio</title><desc id="desc">Android, full-stack, local AI and interactive web experiences.</desc>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#101c31"/></linearGradient>
+<linearGradient id="line" x1="0" x2="1"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#91b5f6" stroke-opacity=".075"/></pattern>
+</defs>
+<rect width="1200" height="310" rx="22" fill="url(#bg)"/><rect width="1200" height="310" rx="22" fill="url(#grid)"/>
+<circle cx="1054" cy="102" r="163" fill="none" stroke="#3b82f6" stroke-opacity=".18"/><circle cx="1054" cy="102" r="113" fill="none" stroke="#2dd4bf" stroke-opacity=".25"/><circle cx="1054" cy="102" r="63" fill="#172944" stroke="#60a5fa" stroke-opacity=".5"/>
+<path d="M910 245L1120 35M984 275L1180 79" stroke="#60a5fa" stroke-opacity=".15" stroke-width="1"/>
+<text x="1054" y="118" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="46" fill="#e5efff">DB</text>
+<rect x="52" y="43" width="44" height="4" rx="2" fill="url(#line)"/>
+<text x="110" y="49" font-family="Arial,sans-serif" font-weight="700" font-size="14" letter-spacing="3" fill="#91b5f6">DEVELOPER PORTFOLIO</text>
+<text x="49" y="134" font-family="Arial,sans-serif" font-weight="700" font-size="70" fill="#f8fafc">Dev Belani</text>
+<text x="54" y="178" font-family="Arial,sans-serif" font-size="22" fill="#a7b7cd">Android &amp; Full-Stack Developer · B.Tech AI Student</text>
+<text x="54" y="220" font-family="Arial,sans-serif" font-size="18" fill="#d0e2f7">Build for people. Design for clarity. Engineer for privacy.</text>
+<g font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#a7e0ff"><text x="54" y="275">OFFLINE-FIRST</text><text x="249" y="275">LOCAL AI</text><text x="386" y="275">CREATIVE WEB</text></g>
+<path d="M52 250H664" stroke="#314561" stroke-width="1"/>
+</svg>
