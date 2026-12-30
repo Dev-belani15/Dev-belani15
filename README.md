@@ -6,6 +6,7 @@ Full-stack developer and B.Tech AI student. I build Android apps and web project
 
 ## Projects
 
+- **[SkillPath AI](https://github.com/Dev-belani15/skillpath-ai)** — Adaptive mathematics learning with a trained Bayesian Knowledge Tracing model, personalized practice, persistent progress and optional local LLM explanations. Python, FastAPI, SQLite, Ollama.
 - **[TalentForge](https://talentforge.embarko.app/)** — AI resume builder and ATS checker. Your details are masked in the browser before anything is sent to the AI. Next.js, TypeScript, Groq, Gemini. [Code](https://github.com/Dev-belani15/resume-builder)
 - **[DreamRoom Designer](https://dreamroom-designer.embarko.app/)** — Design a room in the browser. Drag furniture around, change colours, switch between day and night, export the result. React, Next.js, Zustand, Framer Motion. [Code](https://github.com/Dev-belani15/dreamroom-designer)
 - **[ROSSO — The Art of Speed](https://rosso-art-of-speed-nine.vercel.app/)** — A scroll-based web page about the Porsche 550 Spyder. HTML, CSS, JavaScript. [Code](https://github.com/Dev-belani15/rosso-art-of-speed)
@@ -19,7 +20,7 @@ Full-stack developer and B.Tech AI student. I build Android apps and web project
 
 ## Tech I use
 
-Kotlin, Jetpack Compose, TypeScript, React, Next.js, Python, FastAPI, Node.js, PostgreSQL, Ollama
+Kotlin, Jetpack Compose, TypeScript, React, Next.js, Python, FastAPI, SQLite, PostgreSQL, Node.js, Ollama, NumPy, SciPy
 
 ## Contact
 
