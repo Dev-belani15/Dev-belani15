@@ -8,7 +8,7 @@ In 2027, I am focusing on Python, Android, and building useful AI projects.
 
 ## Featured projects
 
-- **[SkillPath AI](https://skillpath-ai.embarko.app/)** — Adaptive maths learning with personalised practice and progress tracking. Python, FastAPI, SQLite, Ollama. [Code](https://github.com/Dev-belani15/skillpath-ai)
+- **[SkillPath AI](https://github.com/Dev-belani15/skillpath-ai)** — Contextual career discovery and personalized learning roadmaps, with reply-dependent questions, 25 specializations, practical projects and optional AI interpretation. Python, FastAPI, JavaScript. [Original math ML demo (V1)](https://skillpath-ai.embarko.app/)
 - **[TalentForge](https://talentforge.embarko.app/)** — AI resume builder and ATS checker. Your details are masked in the browser before anything is sent to the AI. Next.js, TypeScript, Groq, Gemini. [Code](https://github.com/Dev-belani15/resume-builder)
 - **[PRESY Offline Studio](https://github.com/Dev-belani15/presy-offline-studio)** — Android app for music, audiobooks and eBooks, works fully offline. Kotlin, Jetpack Compose, Media3, Room.
 - **[DreamRoom Designer](https://dreamroom-designer.embarko.app/)** — Design a room in the browser. Drag furniture around, change colours, switch between day and night, export the result. React, Next.js, Zustand, Framer Motion. [Code](https://github.com/Dev-belani15/dreamroom-designer)
